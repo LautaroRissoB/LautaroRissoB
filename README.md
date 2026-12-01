@@ -6,14 +6,14 @@
 </p>
 
 <p>
-  <a href="https://lautaro-risso.vercel.app/"><img alt="Portfolio" src="assets/btn-portfolio.svg" height="40"></a>&nbsp;
+  <a href="https://lautarorissob.github.io/"><img alt="Portfolio" src="assets/btn-portfolio.svg" height="40"></a>&nbsp;
   <a href="https://www.linkedin.com/in/lautaro-risso-bartalomey"><img alt="LinkedIn" src="assets/btn-linkedin.svg" height="40"></a>&nbsp;
   <a href="mailto:lautirissob@gmail.com"><img alt="Email: lautirissob@gmail.com" src="assets/btn-email.svg" height="40"></a>
 </p>
 
 **Product generalist who builds.** I take work from the first customer conversation to software in production — and I run the commercial side that gets it sold. When something needs to exist, I build it myself with AI-assisted development (Claude Code, Cursor). I'm at my best where the role isn't fully defined yet.
 
-<sub>📍 Buenos Aires · remote (UTC−3) · open to relocation &nbsp;·&nbsp; English C1/C2 · Spanish native · Italian basic</sub>
+<sub>📍 Buenos Aires · remote (UTC−3) · open to relocation &nbsp;·&nbsp; English C2 · Spanish native · Italian basic</sub>
 
 <br>
 
@@ -23,23 +23,23 @@
 <tr>
 <td width="50%" valign="top">
 
-### Troppero &nbsp;<img alt="Pre-launch" src="https://img.shields.io/badge/pre--launch-C05619?style=flat-square">
-<sub><b>CO-FOUNDER · PRODUCT &amp; ENGINEERING</b> &nbsp;·&nbsp; Sep 2026 – present &nbsp;·&nbsp; <a href="https://troppero.com">troppero.com&nbsp;↗</a></sub>
+### Troppero &nbsp;<img alt="Live, in production" src="https://img.shields.io/badge/live%20·%20in%20production-2F6F4E?style=flat-square">
+<sub><b>CO-FOUNDER · PRODUCT &amp; ENGINEERING</b> &nbsp;·&nbsp; launched Nov 2026 &nbsp;·&nbsp; <a href="https://troppero.com">troppero.com&nbsp;↗</a> &nbsp;·&nbsp; <a href="https://app.troppero.com">live app&nbsp;↗</a></sub>
 
-Livestock-management software for Argentine ranchers, about to launch. I own product and go-to-market, and I build it hands-on.
+Livestock-management software for Argentine ranchers, built at Orka Studio. Launched to production in Nov 2026 with a ~600-head operation as first customer. I own product and go-to-market, and I build it hands-on.
 
-- Offline-first PWA for fields with no signal
-- Satellite paddock maps
-- Multi-tenant Supabase backend
-- AI receipt extraction from a photo
+- Per-person permissions enforced at the database level, validated across all 64 combinations
+- WhatsApp AI agent (with my co-founder): text, voice, photo or PDF → confirmed record, ~US$0.001/message
+- Launch: 32 database migrations on live data, no data loss
+- Offline-first PWA, satellite paddock maps, AI receipt extraction
 
 </td>
 <td width="50%" valign="top">
 
 ### Orka Studio &nbsp;<img alt="Several clients" src="https://img.shields.io/badge/several%20clients-30363D?style=flat-square">
-<sub><b>CO-FOUNDER · PRODUCT &amp; COMMERCIAL</b> &nbsp;·&nbsp; Mar 2026 – present</sub>
+<sub><b>FOUNDING MEMBER &amp; PRODUCT LEAD</b> &nbsp;·&nbsp; 2025 – present</sub>
 
-A two-person software studio, with a technical co-founder. I run the full client cycle — prospecting, discovery, scoping, proposals, delivery — and I build.
+A software studio, with a technical co-founder. I own the commercial side end to end — prospecting, proposals, pricing, client relationships — and build hands-on on a reusable multi-tenant base that cut new-client delivery from months to weeks.
 
 - **Gestiones Laborales** — AI recruiting platform for an HR consultancy
 - **Hormimonte** — remote monitoring for a concrete plant
@@ -51,7 +51,7 @@ A two-person software studio, with a technical co-founder. I run the full client
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg">
-  <img alt="500+ head of cattle tracked by Troppero's first rancher client (pre-launch) · 550+ work histories auto-parsed and 180 candidates across 11 searches at Gestiones Laborales" src="assets/metrics-light.svg" width="100%">
+  <img alt="~600 head of cattle at Troppero's first customer (in production since Nov 2026) · 550+ work histories auto-parsed and 180 candidates across 11 searches at Gestiones Laborales" src="assets/metrics-light.svg" width="100%">
 </picture>
 
 ### Selected work at Orka
@@ -95,7 +95,7 @@ A governed knowledge base and custom AI-agent skills — planning, code review, 
 
 <table>
 <tr>
-<td width="24%" valign="top"><b>Ágora</b><br><sub>Jul 2025 – Jul 2026</sub></td>
+<td width="24%" valign="top"><b>Ágora</b><br><sub>Jul 2025 – Jun 2026</sub></td>
 <td valign="top"><b>Growth &amp; Activation, core team</b> · early-stage B2B SaaS (booking &amp; scheduling)<br>Owned activation and retention. Shipped a three-channel churn-recovery system (Intercom, email, WhatsApp Business) and built an internal Slack-triggered AI agent that queried Amplitude to surface onboarding drop-offs.</td>
 </tr>
 <tr>
@@ -123,7 +123,7 @@ Discovery & user interviews · scoping · roadmap prioritization · activation /
 <img alt="AI agents" src="https://img.shields.io/badge/AI%20agents-30363D?style=flat-square">
 
 **Engineering**<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cnextjs%2Cvite%2Ctailwind%2Csupabase%2Cgithubactions%2Cvitest%2Cvercel&theme=dark&perline=9"><img alt="TypeScript, React, Next.js, Vite, Tailwind, Supabase, GitHub Actions, Vitest, Vercel" src="https://skillicons.dev/icons?i=ts,react,nextjs,vite,tailwind,supabase,githubactions,vitest,vercel&theme=light&perline=9" height="44"></picture><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cnextjs%2Cvite%2Ctailwind%2Csupabase%2Cpostgres%2Cgithubactions%2Cvitest%2Cvercel&theme=dark&perline=10"><img alt="TypeScript, React, Next.js, Vite, Tailwind, Supabase, PostgreSQL, GitHub Actions, Vitest, Vercel" src="https://skillicons.dev/icons?i=ts,react,nextjs,vite,tailwind,supabase,postgres,githubactions,vitest,vercel&theme=light&perline=10" height="44"></picture><br>
 <img alt="PWA / offline-first" src="https://img.shields.io/badge/PWA%20·%20offline--first-30363D?style=flat-square">
 <img alt="Dexie" src="https://img.shields.io/badge/Dexie-30363D?style=flat-square">
 <img alt="Leaflet" src="https://img.shields.io/badge/Leaflet-30363D?style=flat-square&logo=leaflet&logoColor=white">
