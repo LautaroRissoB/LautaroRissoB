@@ -6,7 +6,6 @@
 </p>
 
 <p>
-  <a href="https://lautarorissob.github.io/"><img alt="Portfolio" src="assets/btn-portfolio.svg" height="40"></a>&nbsp;
   <a href="https://www.linkedin.com/in/lautaro-risso-bartalomey"><img alt="LinkedIn" src="assets/btn-linkedin.svg" height="40"></a>&nbsp;
   <a href="mailto:lautirissob@gmail.com"><img alt="Email: lautirissob@gmail.com" src="assets/btn-email.svg" height="40"></a>
 </p>
